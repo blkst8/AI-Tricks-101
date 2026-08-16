@@ -1,3 +1,5 @@
+
+
 # AI TRICKS 101
 
 In this file, I describe AI tricks and some useful concepts. If you think something is missing, please send a PR and complete this file.
@@ -12,7 +14,7 @@ A prompt is the shared language between a user and an AI model. Each agent can e
 
 ```
 "AI models are stupid workers that don't know what you want, so tell them exactly what their job is."
-In other words: "You can drink wine from a bowl or a glass. With both, you're drinking water. BUT AT WHAT COST?"
+In other words: "You can drink wine from a bowl or a glass. With both, you're drinking wine. BUT AT WHAT COST?"
 ```
 
 ### 1.2 ROLE
